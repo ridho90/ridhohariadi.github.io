@@ -1,0 +1,56 @@
+/* "Late Service" design tokens — ridhohariadi.com
+   Sources: Limón (color), Equals (type), Dennis Snellenberg (components). See DESIGN.md.
+   Font paths are relative to docs/design-system/; when copied into assets/, use url("fonts/...") */
+
+@font-face { font-family: "Instrument Serif"; src: url("../../assets/fonts/instrument-serif-400.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Instrument Serif"; src: url("../../assets/fonts/instrument-serif-400-italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Hanken Grotesk"; src: url("../../assets/fonts/hanken-grotesk-var.woff2") format("woff2"); font-weight: 100 900; font-style: normal; font-display: swap; }
+@font-face { font-family: "IBM Plex Mono"; src: url("../../assets/fonts/ibm-plex-mono-400.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "IBM Plex Mono"; src: url("../../assets/fonts/ibm-plex-mono-500.woff2") format("woff2"); font-weight: 500; font-style: normal; font-display: swap; }
+
+:root {
+  /* Color — from Limón, muted text tones added and checked */
+  --night: #1d0b0d;        /* dark canvas, text on light */
+  --forest: #103b15;       /* headings & links on light, deep panels */
+  --lemon: #f7ea48;        /* one accent: CTA fill, highlight — dark/forest surfaces only */
+  --cream: #fcf9f0;        /* light canvas */
+  --sage: #dbe2dc;         /* hairlines, quiet panels */
+  --ink-muted: #4f5a50;    /* secondary text on cream/sage (6.85 / 5.47) */
+  --night-muted: #b9c2ba;  /* secondary text on night (10.39) */
+  --night-faint: #8f9a90;  /* metadata on night only (6.50) */
+  --ring: rgb(252 249 240 / 0.18); /* inset 1px ring on dark */
+
+  /* Type */
+  --font-display: "Instrument Serif", "Times New Roman", serif;
+  --font-body: "Hanken Grotesk", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+
+  --step-mono: 0.75rem;                               /* 12px labels, uppercase, +0.08em */
+  --step-0: 1.0625rem;                                /* 17px body */
+  --step-1: 1.25rem;                                  /* 20px lead */
+  --step-2: clamp(1.5rem, 1.2rem + 1vw, 2rem);        /* card titles */
+  --step-3: clamp(2.25rem, 1.6rem + 2.6vw, 3.5rem);   /* section titles */
+  --step-4: clamp(3rem, 1.6rem + 6vw, 6.875rem);      /* hero headline, 110px max */
+  --step-5: clamp(4.5rem, 1rem + 15vw, 13.5rem);      /* giant name, bleeds off edge */
+
+  --leading-display: 0.95;
+  --leading-body: 1.55;
+  --tracking-display: -0.02em;
+  --tracking-mono: 0.08em;
+
+  /* Space (4px base) */
+  --space-1: 0.25rem; --space-2: 0.5rem; --space-3: 0.75rem; --space-4: 1rem;
+  --space-5: 1.5rem;  --space-6: 2rem;   --space-7: 3rem;    --space-8: 4.5rem;
+  --space-9: clamp(4.5rem, 3rem + 6vw, 8.5rem); /* section gap */
+  --max: 76rem;
+  --gutter: clamp(1.25rem, 0.5rem + 3vw, 3rem);
+
+  /* Shape */
+  --radius-pill: 999px;   /* buttons, tags */
+  --radius-card: 10px;    /* cards, images */
+  --radius-input: 2px;
+  --hairline: 1px solid var(--sage);
+  --hairline-dark: 1px solid rgb(252 249 240 / 0.14);
+
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+}

@@ -8,7 +8,9 @@ GitHub Pages publishes the root of the `main` branch. The repository default bra
 
 ## Pages
 
-- `index.html`: professional overview, Master of Management, experience, and digital projects.
+- `index.html`: professional overview (Late Service design: hero lamp, experience, restaurant websites for clients, contact). Styles in `assets/late-service.css`, hero effect in `assets/lamp.js`, fonts self-hosted in `assets/fonts/`.
+- `id/index.html`: Indonesian homepage; subpages stay English and are labelled (EN).
+- `docs/design-system/`: design system and landing research for the Dec 2026 redesign.
 - `background.html`: selected experience, education, and training.
 - `career-summary.html`: printable career overview; browser Print / Save as PDF.
 - `contact.html`: email, clipboard action with manual-copy fallback, and LinkedIn.
@@ -24,10 +26,12 @@ Buildless HTML, CSS, and vanilla JavaScript. No dependency install or build step
 
 ## Content
 
-Primary positioning is hospitality and operations, based in Malang, Indonesia. Highest qualification is Master of Management (NZQF Level 9), ICL Graduate Business School, Auckland, Certified 2026. Digital projects support the main career narrative. No unverified performance figures, employer endorsements, or senior cruise titles are asserted.
+Primary positioning is hospitality and operations (employers first); restaurant/cafe websites are the secondary client offer, based in Malang, Indonesia. Highest qualification is Master of Management (NZQF Level 9), ICL Graduate Business School, Auckland, Certified 2026. Digital projects support the main career narrative. No unverified performance figures, employer endorsements, or senior cruise titles are asserted.
 
 ## Validation and rollback
 
 Validate local links, anchors, images, JavaScript syntax, desktop/mobile layouts, and contact actions before deployment. Monitor the GitHub Pages workflow after updating `main`, then verify the custom domain. Clipboard access requires a secure origin and permission; manual copy remains available.
 
 Rollback by reverting the redesign commit on `main`; avoid rewriting branch history. The pre-redesign live commit is `153a919a5579894e7ac7ec0f7a791a7bd5d1de6c`.
+
+Run tests with Python 3.9+ (the system `python3` 3.8 fails on `dict | dict`): `/usr/local/bin/python3.13 -m unittest discover -s tests && /usr/local/bin/python3.13 scripts/check_customer_site.py`.

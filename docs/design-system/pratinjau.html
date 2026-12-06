@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Late Service — design system preview</title>
+<link rel="stylesheet" href="tokens.css">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--cream);color:var(--night);font:400 var(--step-0)/var(--leading-body) var(--font-body)}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 var(--gutter)}
+.mono{font:500 var(--step-mono)/1.3 var(--font-mono);letter-spacing:var(--tracking-mono);text-transform:uppercase}
+h1,h2,h3{font-family:var(--font-display);font-weight:400;letter-spacing:var(--tracking-display);line-height:var(--leading-display);margin:0}
+em{font-style:italic}
+.dark{background:var(--night);color:var(--cream)}
+.hero{overflow-x:clip;padding:var(--space-8) 0 0}
+.hero-grid{display:grid;grid-template-columns:1.3fr .7fr;gap:var(--space-7);align-items:end}
+.hero h1{font-size:var(--step-4)}
+.hero h1 em{color:var(--lemon)}
+.hero p.lead{color:var(--night-muted);font-size:var(--step-1);max-width:34ch;margin:var(--space-5) 0}
+.hero .mono{color:var(--night-faint)}
+.portrait{margin:0;border-radius:var(--radius-card);overflow:hidden;box-shadow:inset 0 0 0 1px var(--ring)}
+.portrait img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover}
+.giant{font-family:var(--font-display);font-size:var(--step-5);line-height:.8;letter-spacing:-.03em;white-space:nowrap;margin:var(--space-7) 0 -0.12em;color:var(--cream)}
+.actions{display:flex;flex-wrap:wrap;gap:var(--space-3);align-items:center}
+.btn{display:inline-flex;align-items:center;gap:.5em;min-height:48px;padding:0 1.4em;border-radius:var(--radius-pill);font:600 1rem/1 var(--font-body);text-decoration:none;border:0;cursor:pointer}
+.btn-primary{background:var(--lemon);color:var(--night)}
+.btn-ghost{background:transparent;color:var(--cream);box-shadow:inset 0 0 0 1px var(--ring)}
+.btn-ghost-light{background:transparent;color:var(--forest);box-shadow:inset 0 0 0 1px var(--forest)}
+.btn:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(--lemon);outline-offset:3px}
+.light .btn:focus-visible,.light input:focus-visible{outline-color:var(--forest)}
+.tag{display:inline-block;padding:.35em .9em;border-radius:var(--radius-pill);box-shadow:inset 0 0 0 1px var(--ring);color:var(--night-muted)}
+section.light{padding:var(--space-9) 0}
+.light h2{font-size:var(--step-3);color:var(--forest);margin-bottom:var(--space-6)}
+.ledger{border-top:1px solid var(--forest)}
+.row{display:grid;grid-template-columns:12rem 1fr 1.2fr;gap:var(--space-5);padding:var(--space-5) 0;border-bottom:var(--hairline)}
+.row .mono{color:var(--ink-muted)}
+.row h3{font-size:var(--step-2);color:var(--forest)}
+.row p{margin:0;color:var(--ink-muted)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--space-5);margin-top:var(--space-7)}
+.card img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top;border-radius:var(--radius-card);border:var(--hairline);display:block}
+.card .mono{color:var(--ink-muted);margin:var(--space-4) 0 var(--space-2)}
+.card h3{font-size:var(--step-2);color:var(--forest)}
+.card a{color:inherit;text-decoration:none}
+.card p{margin:var(--space-2) 0 0;color:var(--ink-muted)}
+.forest{background:var(--forest);color:var(--cream);padding:var(--space-8) 0}
+.form{display:grid;grid-template-columns:1fr 1fr;gap:var(--space-4);max-width:44rem;margin-top:var(--space-6)}
+.form label{display:grid;gap:var(--space-2);color:var(--sage)}
+.form input,.form textarea{font:inherit;padding:.8em 1em;border-radius:var(--radius-input);border:1px solid rgb(252 249 240 / .3);background:transparent;color:var(--cream)}
+.form .full{grid-column:1/-1}
+.swatches{display:grid;grid-template-columns:repeat(8,1fr);gap:var(--space-3);margin-top:var(--space-6)}
+.sw{border-radius:var(--radius-card);border:var(--hairline);overflow:hidden;font-size:.8rem}
+.sw div{height:72px}
+.sw span{display:block;padding:var(--space-2)}
+.types p{margin:var(--space-3) 0}
+@media (max-width:760px){
+ .hero-grid,.cards,.form{grid-template-columns:1fr}
+ .row{grid-template-columns:1fr;gap:var(--space-2)}
+ .swatches{grid-template-columns:repeat(2,1fr)}
+}
+@media (prefers-reduced-motion:no-preference){.btn{transition:transform .2s var(--ease)}.btn:hover{transform:translateY(-2px)}}
+</style>
+</head>
+<body>
+<section class="dark hero">
+  <div class="wrap">
+    <p class="mono">Malang, Indonesia · EN / ID</p>
+    <div class="hero-grid">
+      <div>
+        <h1>Good service starts with <em>good operations.</em></h1>
+        <p class="lead">Restaurant management, international cruise service and a Master of Management from New Zealand.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#">View career summary ↗</a>
+          <a class="btn btn-ghost" href="#">Need a restaurant website?</a>
+          <span class="tag mono">Open to F&amp;B roles</span>
+        </div>
+      </div>
+      <figure class="portrait"><img src="../../images/profile.webp" alt="Portrait of Ridho Kusumo Hariadi" width="400" height="400"></figure>
+    </div>
+    <p class="giant" aria-hidden="true">Ridho Hariadi</p>
+  </div>
+</section>
+
+<section class="light">
+  <div class="wrap">
+    <p class="mono" style="color:var(--ink-muted)">Ledger row · experience</p>
+    <h2>Grounded in <em>day-to-day</em> service.</h2>
+    <div class="ledger">
+      <div class="row"><p class="mono">Malang · 2018–2021</p><h3>Restaurant Manager<br><span style="font-size:.6em;color:var(--ink-muted)">Warunk Laseman</span></h3><p>Supervised approximately seven staff, coordinated rosters and training, managed supplier orders.</p></div>
+      <div class="row"><p class="mono">International cruise</p><h3>F&amp;B Service<br><span style="font-size:.6em;color:var(--ink-muted)">AIDA Cruises</span></h3><p>International dining service; supported AIDAaura's post-COVID reopening.</p></div>
+    </div>
+    <div class="cards">
+      <article class="card"><a href="#"><img src="../../images/work/mulan.png" alt="Mulan website screenshot"><p class="mono">Restaurant website</p><h3>Mulan ↗</h3></a><p>Menu, reservations and takeaway in one journey.</p></article>
+      <article class="card"><a href="#"><img src="../../images/work/tbc.png" alt="Takapuna Beach Cafe website screenshot"><p class="mono">Cafe rebuild</p><h3>Takapuna Beach Cafe ↗</h3></a><p>Menus and visit planning for a waterfront cafe.</p></article>
+      <article class="card"><a href="#"><img src="../../images/work/fresh-soy-tempeh.png" alt="Fresh Soy Tempeh website screenshot"><p class="mono">Product landing page</p><h3>Fresh Soy Tempeh ↗</h3></a><p>Stockists and a direct WhatsApp order path.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="forest">
+  <div class="wrap">
+    <p class="mono" style="color:var(--sage)">Form · on forest</p>
+    <h2 style="font-size:var(--step-3)">Tell me about your <em>restaurant.</em></h2>
+    <form class="form" onsubmit="return false">
+      <label class="mono">Name<input type="text" autocomplete="name"></label>
+      <label class="mono">Venue<input type="text"></label>
+      <label class="mono full">What should the site do?<textarea rows="3"></textarea></label>
+      <div class="full actions"><button class="btn btn-primary" type="submit">Send enquiry →</button></div>
+    </form>
+  </div>
+</section>
+
+<section class="light">
+  <div class="wrap types">
+    <p class="mono" style="color:var(--ink-muted)">Swatches &amp; type</p>
+    <div class="swatches">
+      <div class="sw"><div style="background:#1d0b0d"></div><span>night #1d0b0d</span></div>
+      <div class="sw"><div style="background:#103b15"></div><span>forest #103b15</span></div>
+      <div class="sw"><div style="background:#f7ea48"></div><span>lemon #f7ea48</span></div>
+      <div class="sw"><div style="background:#fcf9f0"></div><span>cream #fcf9f0</span></div>
+      <div class="sw"><div style="background:#dbe2dc"></div><span>sage #dbe2dc</span></div>
+      <div class="sw"><div style="background:#4f5a50"></div><span>ink-muted</span></div>
+      <div class="sw"><div style="background:#b9c2ba"></div><span>night-muted</span></div>
+      <div class="sw"><div style="background:#8f9a90"></div><span>night-faint</span></div>
+    </div>
+    <p style="font:400 var(--step-4)/.95 var(--font-display);color:var(--forest);margin-top:var(--space-7)">Instrument <em>Serif</em></p>
+    <p style="font-size:var(--step-1)">Hanken Grotesk — body and UI, 400 / 500 / 600.</p>
+    <p class="mono">IBM Plex Mono — labels · 2018–2021 · Malang</p>
+    <div class="actions" style="margin-top:var(--space-5)"><a class="btn btn-ghost-light" href="#">Ghost button on light</a></div>
+  </div>
+</section>
+</body>
+</html>
