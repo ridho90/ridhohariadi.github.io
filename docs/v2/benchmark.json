@@ -1,0 +1,50 @@
+{
+  "before": {
+    "lighthouse": "12.8.2",
+    "formFactor": "mobile",
+    "throttling": {
+      "rttMs": 150,
+      "throughputKbps": 1638.4,
+      "requestLatencyMs": 562.5,
+      "downloadThroughputKbps": 1474.5600000000002,
+      "uploadThroughputKbps": 675,
+      "cpuSlowdownMultiplier": 4
+    },
+    "scores": {
+      "performance": 0.99,
+      "accessibility": 1,
+      "seo": 1
+    },
+    "metrics": {
+      "first-contentful-paint": 1358.2932,
+      "largest-contentful-paint": 1958.2932,
+      "cumulative-layout-shift": 0.0152198286927097,
+      "total-blocking-time": 0,
+      "total-byte-weight": 1124058
+    }
+  },
+  "after": {
+    "lighthouse": "12.8.2",
+    "formFactor": "mobile",
+    "throttling": {
+      "rttMs": 150,
+      "throughputKbps": 1638.4,
+      "requestLatencyMs": 562.5,
+      "downloadThroughputKbps": 1474.5600000000002,
+      "uploadThroughputKbps": 675,
+      "cpuSlowdownMultiplier": 4
+    },
+    "scores": {
+      "performance": 1,
+      "accessibility": 1,
+      "seo": 1
+    },
+    "metrics": {
+      "first-contentful-paint": 1059.2315999999998,
+      "largest-contentful-paint": 1806.1544,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 0,
+      "total-byte-weight": 444306
+    }
+  }
+}
