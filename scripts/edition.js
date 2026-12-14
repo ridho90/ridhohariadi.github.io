@@ -19,7 +19,7 @@ const media = gsap.matchMedia();
 media.add("(prefers-reduced-motion: no-preference)", () => {
   // Keep the photograph visible even while the line work is being drawn.
   gsap.timeline({defaults:{ease:"power3.out"}})
-    .from("h1 b", {yPercent:105, duration:.75, stagger:.09})
+    .from("h1 b", {yPercent:5, duration:.65, stagger:.09})
     .from(".orbit ellipse", {drawSVG:"0%", stagger:.035, duration:1.15}, .08);
   gsap.to(".orbit g", {
     rotation:17, transformOrigin:"50% 50%", yPercent:-12, ease:"none",
