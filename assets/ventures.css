@@ -1,0 +1,25 @@
+.lead a{color:inherit;text-decoration:underline;text-decoration-color:var(--accent);text-underline-offset:.16em;text-decoration-thickness:2px}
+.ventures{display:grid;grid-template-columns:1fr 1.25fr 1.25fr;gap:4vw;margin-block:3rem;align-items:start;border-top:1px solid #88887f80;padding-top:2rem;scroll-margin-top:2rem}
+.ventures h3,.ventures strong{margin:0;font-size:clamp(26px,2.4vw,42px);letter-spacing:-.045em;line-height:1.1;font-weight:600}
+.ventures a{display:block;color:inherit;text-decoration:none}
+.ventures strong{display:flex;align-items:center;gap:.5em}
+.ventures svg{color:#aa3205}
+.ventures p{margin:14px 0 0;font-size:17px;line-height:1.5;max-width:39ch}
+.sites .ventures p{color:#cccac3}
+.sites .ventures svg{color:#ff814f}
+.ventures a:hover strong,.ventures a:focus-visible strong{text-decoration:underline;text-underline-offset:.16em}
+.stage.tempe-renyah{background:#e6ad30}
+.stage.seduh-sore{background:#ad8161}
+.stage.pangkas-rapi{background:#55727a}
+.stage.temu-janji{background:#ceaa98}
+.projects.demos{grid-template-columns:repeat(2,minmax(0,1fr))}
+.projects.demos .project-image{height:auto;aspect-ratio:3/2}
+@media(prefers-reduced-motion:no-preference){
+ .ventures svg{transition:transform .25s ease}
+ .ventures a:is(:hover,:focus-visible) svg{transform:translate(4px,-4px)}
+}
+@media(max-width:740px){
+ .ventures,.projects.demos{grid-template-columns:1fr;gap:1.75rem}
+ .ventures h3{font-size:21px}
+ .ventures p{margin-top:.6rem}
+}
