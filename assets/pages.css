@@ -36,3 +36,16 @@
  .case-image{padding:4%;margin-top:36px}
  .case-next{flex-wrap:wrap;gap:20px}
 }
+@media screen {
+  .menu {min-height:44px}
+  .nav-links a, .button {min-height:44px; display:inline-flex; align-items:center}
+  .page-heading .eyebrow, .case-hero .eyebrow {display:flex; align-items:center; gap:16px}
+  :is(.page-heading,.case-hero) .eyebrow::before {
+    content:""; display:inline-block; width:44px; height:12px; flex:none;
+    border:1.5px solid #ff511b; border-radius:50%; transform:rotate(-16deg);
+  }
+}
+@media screen and (prefers-reduced-motion:no-preference) {
+  .button {transition:scale .2s ease-out, background-color .2s, color .2s}
+  .button:active {scale:.97; transition-duration:.1s}
+}
